@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.example</groupId>
-    <artifactId>Lab_Ipprpo_2</artifactId>
+    <artifactId>SortBubbleOrChoice</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
